@@ -70,7 +70,7 @@ This project implements a robust tooth detection and numbering system using YOLO
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/DentalVision-AI.git
+   git clone https://github.com/rudzz1950/DentalVision-AI.git
    cd DentalVision-AI
    ```
 
